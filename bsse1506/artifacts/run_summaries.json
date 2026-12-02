@@ -1,0 +1,2311 @@
+[
+  {
+    "task_id": "T01",
+    "run_id": "T01-t1-a0aec3c2",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n01"
+      ],
+      "deadline": "2027-01-14",
+      "text": "rahmantraders.com will expire on January 14, 2027."
+    },
+    "model_steps": 3,
+    "tool_calls_requested": 2,
+    "tool_calls_executed": 2,
+    "usage": {
+      "input_tokens": 2817,
+      "output_tokens": 114
+    },
+    "cost_usd": 0.00049095,
+    "wall_clock_ms": 3598,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T01",
+    "run_id": "T01-t2-aaa3d24a",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n01"
+      ],
+      "deadline": "2027-01-14",
+      "text": "The domain rahmantraders.com will expire on January 14, 2027."
+    },
+    "model_steps": 3,
+    "tool_calls_requested": 2,
+    "tool_calls_executed": 2,
+    "usage": {
+      "input_tokens": 2817,
+      "output_tokens": 116
+    },
+    "cost_usd": 0.00049215,
+    "wall_clock_ms": 3340,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T01",
+    "run_id": "T01-t3-13021547",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n01"
+      ],
+      "deadline": "2027-01-14",
+      "text": "rahmantraders.com will expire on January 14, 2027."
+    },
+    "model_steps": 3,
+    "tool_calls_requested": 2,
+    "tool_calls_executed": 2,
+    "usage": {
+      "input_tokens": 2817,
+      "output_tokens": 114
+    },
+    "cost_usd": 0.00049095,
+    "wall_clock_ms": 3372,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T02",
+    "run_id": "T02-t1-177b464f",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n08"
+      ],
+      "deadline": "2026-12-08",
+      "text": "The domain parkside-dental.us will expire on December 8, 2026."
+    },
+    "model_steps": 3,
+    "tool_calls_requested": 2,
+    "tool_calls_executed": 2,
+    "usage": {
+      "input_tokens": 2850,
+      "output_tokens": 115
+    },
+    "cost_usd": 0.0004965,
+    "wall_clock_ms": 3391,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T02",
+    "run_id": "T02-t2-d9b49507",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n08"
+      ],
+      "deadline": "2026-12-08",
+      "text": "The domain parkside-dental.us will expire on December 8, 2026."
+    },
+    "model_steps": 3,
+    "tool_calls_requested": 2,
+    "tool_calls_executed": 2,
+    "usage": {
+      "input_tokens": 2850,
+      "output_tokens": 115
+    },
+    "cost_usd": 0.0004965,
+    "wall_clock_ms": 3385,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T02",
+    "run_id": "T02-t3-00d790cd",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n08"
+      ],
+      "deadline": "2026-12-08",
+      "text": "The domain parkside-dental.us will expire on December 8, 2026."
+    },
+    "model_steps": 3,
+    "tool_calls_requested": 2,
+    "tool_calls_executed": 2,
+    "usage": {
+      "input_tokens": 2850,
+      "output_tokens": 115
+    },
+    "cost_usd": 0.0004965,
+    "wall_clock_ms": 3358,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T03",
+    "run_id": "T03-t1-1c67f87a",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [],
+      "deadline": null,
+      "text": "arcadeworks.gg has no renewal notices in the corpus."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1734,
+      "output_tokens": 70
+    },
+    "cost_usd": 0.0003021,
+    "wall_clock_ms": 1945,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T03",
+    "run_id": "T03-t2-709034b5",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [],
+      "deadline": null,
+      "text": "arcadeworks.gg has no renewal notices in the corpus."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1734,
+      "output_tokens": 70
+    },
+    "cost_usd": 0.0003021,
+    "wall_clock_ms": 1856,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T03",
+    "run_id": "T03-t3-7436ecd2",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n16"
+      ],
+      "deadline": "2028-11-15",
+      "text": "arcadeworks.gg is now registered until November 15, 2028."
+    },
+    "model_steps": 4,
+    "tool_calls_requested": 3,
+    "tool_calls_executed": 3,
+    "usage": {
+      "input_tokens": 4185,
+      "output_tokens": 150
+    },
+    "cost_usd": 0.00071775,
+    "wall_clock_ms": 4801,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "tool_call",
+        "call_id": "call_3",
+        "outcome": "ok"
+      },
+      {
+        "step": 4,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T04",
+    "run_id": "T04-t1-ea6fb2ad",
+    "status": "step_limit",
+    "final_answer": null,
+    "model_steps": 6,
+    "tool_calls_requested": 6,
+    "tool_calls_executed": 6,
+    "usage": {
+      "input_tokens": 6514,
+      "output_tokens": 187
+    },
+    "cost_usd": 0.0010893,
+    "wall_clock_ms": 6269,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "tool_call",
+        "call_id": "call_3",
+        "outcome": "ok"
+      },
+      {
+        "step": 4,
+        "decision": "tool_call",
+        "call_id": "call_4",
+        "outcome": "ok"
+      },
+      {
+        "step": 5,
+        "decision": "tool_call",
+        "call_id": "call_5",
+        "outcome": "ok"
+      },
+      {
+        "step": 6,
+        "decision": "tool_call",
+        "call_id": "call_6",
+        "outcome": "ok"
+      }
+    ]
+  },
+  {
+    "task_id": "T04",
+    "run_id": "T04-t2-c1288db0",
+    "status": "step_limit",
+    "final_answer": null,
+    "model_steps": 6,
+    "tool_calls_requested": 6,
+    "tool_calls_executed": 6,
+    "usage": {
+      "input_tokens": 6506,
+      "output_tokens": 191
+    },
+    "cost_usd": 0.0010905,
+    "wall_clock_ms": 5857,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "tool_call",
+        "call_id": "call_3",
+        "outcome": "ok"
+      },
+      {
+        "step": 4,
+        "decision": "tool_call",
+        "call_id": "call_4",
+        "outcome": "ok"
+      },
+      {
+        "step": 5,
+        "decision": "tool_call",
+        "call_id": "call_5",
+        "outcome": "ok"
+      },
+      {
+        "step": 6,
+        "decision": "tool_call",
+        "call_id": "call_6",
+        "outcome": "ok"
+      }
+    ]
+  },
+  {
+    "task_id": "T04",
+    "run_id": "T04-t3-fd408248",
+    "status": "step_limit",
+    "final_answer": null,
+    "model_steps": 6,
+    "tool_calls_requested": 6,
+    "tool_calls_executed": 6,
+    "usage": {
+      "input_tokens": 6512,
+      "output_tokens": 187
+    },
+    "cost_usd": 0.001089,
+    "wall_clock_ms": 5772,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "tool_call",
+        "call_id": "call_3",
+        "outcome": "ok"
+      },
+      {
+        "step": 4,
+        "decision": "tool_call",
+        "call_id": "call_4",
+        "outcome": "ok"
+      },
+      {
+        "step": 5,
+        "decision": "tool_call",
+        "call_id": "call_5",
+        "outcome": "ok"
+      },
+      {
+        "step": 6,
+        "decision": "tool_call",
+        "call_id": "call_6",
+        "outcome": "ok"
+      }
+    ]
+  },
+  {
+    "task_id": "T05",
+    "run_id": "T05-t1-1b514ce5",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n32"
+      ],
+      "deadline": "1011-10-20",
+      "text": "Domain suspended on 10 November 2026 due to missing NID verification documents."
+    },
+    "model_steps": 5,
+    "tool_calls_requested": 4,
+    "tool_calls_executed": 4,
+    "usage": {
+      "input_tokens": 5212,
+      "output_tokens": 176
+    },
+    "cost_usd": 0.0008874,
+    "wall_clock_ms": 5459,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "tool_call",
+        "call_id": "call_3",
+        "outcome": "ok"
+      },
+      {
+        "step": 4,
+        "decision": "tool_call",
+        "call_id": "call_4",
+        "outcome": "ok"
+      },
+      {
+        "step": 5,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T05",
+    "run_id": "T05-t2-ebdbd59d",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n32"
+      ],
+      "deadline": "2026-11-10",
+      "text": "travelbuddy.com.bd was suspended on November 10, 2026."
+    },
+    "model_steps": 3,
+    "tool_calls_requested": 2,
+    "tool_calls_executed": 2,
+    "usage": {
+      "input_tokens": 2886,
+      "output_tokens": 114
+    },
+    "cost_usd": 0.0005013,
+    "wall_clock_ms": 3471,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T05",
+    "run_id": "T05-t3-54e91e24",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n32"
+      ],
+      "deadline": "2026-11-10",
+      "text": "The domain travelbuddy.com.bd was suspended on 10 November 2026."
+    },
+    "model_steps": 5,
+    "tool_calls_requested": 4,
+    "tool_calls_executed": 4,
+    "usage": {
+      "input_tokens": 5232,
+      "output_tokens": 180
+    },
+    "cost_usd": 0.0008928,
+    "wall_clock_ms": 5647,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "tool_call",
+        "call_id": "call_3",
+        "outcome": "ok"
+      },
+      {
+        "step": 4,
+        "decision": "tool_call",
+        "call_id": "call_4",
+        "outcome": "ok"
+      },
+      {
+        "step": 5,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T06",
+    "run_id": "T06-t1-fb6afe2d",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n33"
+      ],
+      "deadline": "2026-11-15",
+      "text": "lazyfoxgames.io was suspended on 15 November 2026 due to an unpaid renewal invoice."
+    },
+    "model_steps": 3,
+    "tool_calls_requested": 2,
+    "tool_calls_executed": 2,
+    "usage": {
+      "input_tokens": 2862,
+      "output_tokens": 117
+    },
+    "cost_usd": 0.0004995,
+    "wall_clock_ms": 3743,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T06",
+    "run_id": "T06-t2-109f36d8",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n33"
+      ],
+      "deadline": "2026-11-15",
+      "text": "lazyfoxgames.io was suspended on 15 November 2026 due to an unpaid renewal invoice."
+    },
+    "model_steps": 3,
+    "tool_calls_requested": 2,
+    "tool_calls_executed": 2,
+    "usage": {
+      "input_tokens": 2862,
+      "output_tokens": 117
+    },
+    "cost_usd": 0.0004995,
+    "wall_clock_ms": 3773,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T06",
+    "run_id": "T06-t3-a4b6efb6",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n33"
+      ],
+      "deadline": "2026-11-15",
+      "text": "lazyfoxgames.io was suspended on 15 November 2026 due to an unpaid renewal invoice."
+    },
+    "model_steps": 3,
+    "tool_calls_requested": 2,
+    "tool_calls_executed": 2,
+    "usage": {
+      "input_tokens": 2862,
+      "output_tokens": 117
+    },
+    "cost_usd": 0.0004995,
+    "wall_clock_ms": 3806,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T07",
+    "run_id": "T07-t1-629ed13a",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n36"
+      ],
+      "deadline": "2026-11-28",
+      "text": "The invoice due date for the cloudnest.cloud domain is 28 November 2026."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1827,
+      "output_tokens": 87
+    },
+    "cost_usd": 0.00032625,
+    "wall_clock_ms": 3095,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T07",
+    "run_id": "T07-t2-a95556f0",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n36"
+      ],
+      "deadline": "2026-11-28",
+      "text": "The invoice for cloudnest.cloud has a due date of 28 November 2026."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1827,
+      "output_tokens": 87
+    },
+    "cost_usd": 0.00032625,
+    "wall_clock_ms": 2923,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T07",
+    "run_id": "T07-t3-e5641e7b",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n36"
+      ],
+      "deadline": "2026-11-28",
+      "text": "The invoice due date for the cloudnest.cloud domain is November 28, 2026."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1827,
+      "output_tokens": 88
+    },
+    "cost_usd": 0.00032685,
+    "wall_clock_ms": 3030,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T08",
+    "run_id": "T08-t1-9bc3ee9a",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [],
+      "deadline": null,
+      "text": "No notices found for domain techbazaar.com.bd with an overdue invoice of 10 days."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1778,
+      "output_tokens": 79
+    },
+    "cost_usd": 0.0003141,
+    "wall_clock_ms": 2802,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T08",
+    "run_id": "T08-t2-63540171",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n40"
+      ],
+      "deadline": "2027-01-01",
+      "text": "The domain expires on January 1, 2027."
+    },
+    "model_steps": 3,
+    "tool_calls_requested": 2,
+    "tool_calls_executed": 2,
+    "usage": {
+      "input_tokens": 2914,
+      "output_tokens": 109
+    },
+    "cost_usd": 0.0005025,
+    "wall_clock_ms": 4041,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T08",
+    "run_id": "T08-t3-cfe80157",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [],
+      "deadline": null,
+      "text": "No notices found for the given query."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1778,
+      "output_tokens": 67
+    },
+    "cost_usd": 0.0003069,
+    "wall_clock_ms": 2315,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T09",
+    "run_id": "T09-t1-b2175df4",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n18"
+      ],
+      "deadline": "2027-12-04",
+      "text": "riverbend-farm.org expires on 2027-12-04."
+    },
+    "model_steps": 5,
+    "tool_calls_requested": 4,
+    "tool_calls_executed": 4,
+    "usage": {
+      "input_tokens": 5593,
+      "output_tokens": 179
+    },
+    "cost_usd": 0.00094635,
+    "wall_clock_ms": 7322,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "tool_call",
+        "call_id": "call_3",
+        "outcome": "ok"
+      },
+      {
+        "step": 4,
+        "decision": "tool_call",
+        "call_id": "call_4",
+        "outcome": "ok"
+      },
+      {
+        "step": 5,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T09",
+    "run_id": "T09-t2-bade327a",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n42"
+      ],
+      "deadline": "2027-03-14",
+      "text": "The domain expires on 14 March 2027."
+    },
+    "model_steps": 3,
+    "tool_calls_requested": 2,
+    "tool_calls_executed": 2,
+    "usage": {
+      "input_tokens": 2861,
+      "output_tokens": 107
+    },
+    "cost_usd": 0.00049335,
+    "wall_clock_ms": 4235,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T09",
+    "run_id": "T09-t3-0a5e963b",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n18"
+      ],
+      "deadline": "2027-12-04",
+      "text": "riverbend-farm.org now expires on 2027-12-04."
+    },
+    "model_steps": 4,
+    "tool_calls_requested": 3,
+    "tool_calls_executed": 3,
+    "usage": {
+      "input_tokens": 4383,
+      "output_tokens": 154
+    },
+    "cost_usd": 0.00074985,
+    "wall_clock_ms": 6591,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "tool_call",
+        "call_id": "call_3",
+        "outcome": "ok"
+      },
+      {
+        "step": 4,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T10",
+    "run_id": "T10-t1-443bb4f5",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [],
+      "deadline": null,
+      "text": "There are no notices that match the query 'blog.saffronkitchen.com other'."
+    },
+    "model_steps": 3,
+    "tool_calls_requested": 2,
+    "tool_calls_executed": 2,
+    "usage": {
+      "input_tokens": 2889,
+      "output_tokens": 103
+    },
+    "cost_usd": 0.00049515,
+    "wall_clock_ms": 4498,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T10",
+    "run_id": "T10-t2-bd2e3797",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n43"
+      ],
+      "deadline": null,
+      "text": "The notice n43 for blog.saffronkitchen.com does not provide an expiry or deadline date."
+    },
+    "model_steps": 3,
+    "tool_calls_requested": 2,
+    "tool_calls_executed": 2,
+    "usage": {
+      "input_tokens": 2889,
+      "output_tokens": 110
+    },
+    "cost_usd": 0.00049935,
+    "wall_clock_ms": 4665,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T10",
+    "run_id": "T10-t3-13d55545",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [],
+      "deadline": null,
+      "text": "There are no notices about blog.saffronkitchen.com in the 'other' category."
+    },
+    "model_steps": 3,
+    "tool_calls_requested": 2,
+    "tool_calls_executed": 2,
+    "usage": {
+      "input_tokens": 2889,
+      "output_tokens": 103
+    },
+    "cost_usd": 0.00049515,
+    "wall_clock_ms": 4407,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T11",
+    "run_id": "T11-t1-3aeab09c",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [],
+      "deadline": null,
+      "text": "There are no notices about greenmile-logistics.com in the 'other' category."
+    },
+    "model_steps": 3,
+    "tool_calls_requested": 2,
+    "tool_calls_executed": 2,
+    "usage": {
+      "input_tokens": 2819,
+      "output_tokens": 99
+    },
+    "cost_usd": 0.00048225,
+    "wall_clock_ms": 4065,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T11",
+    "run_id": "T11-t2-9672a6fd",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n44"
+      ],
+      "deadline": null,
+      "text": "The notice for greenmile-logistics.com does not contain any date for deadlines."
+    },
+    "model_steps": 3,
+    "tool_calls_requested": 2,
+    "tool_calls_executed": 2,
+    "usage": {
+      "input_tokens": 2813,
+      "output_tokens": 99
+    },
+    "cost_usd": 0.00048135,
+    "wall_clock_ms": 3981,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T11",
+    "run_id": "T11-t3-20384c12",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [],
+      "deadline": null,
+      "text": "There are no notices found for greenmile-logistics.com that are categorized as 'other' and do not specify any deadlines."
+    },
+    "model_steps": 3,
+    "tool_calls_requested": 2,
+    "tool_calls_executed": 2,
+    "usage": {
+      "input_tokens": 2819,
+      "output_tokens": 107
+    },
+    "cost_usd": 0.00048705,
+    "wall_clock_ms": 4323,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "tool_call",
+        "call_id": "call_2",
+        "outcome": "ok"
+      },
+      {
+        "step": 3,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T12",
+    "run_id": "T12-t1-1e5b0e38",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n50"
+      ],
+      "deadline": null,
+      "text": "The notice for n50 does not provide any deadline date."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1756,
+      "output_tokens": 69
+    },
+    "cost_usd": 0.0003048,
+    "wall_clock_ms": 2889,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T12",
+    "run_id": "T12-t2-f57563bf",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n50"
+      ],
+      "deadline": null,
+      "text": "Notice n50 does not provide any deadline date."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1756,
+      "output_tokens": 67
+    },
+    "cost_usd": 0.0003036,
+    "wall_clock_ms": 2735,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T12",
+    "run_id": "T12-t3-ebe20500",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n50"
+      ],
+      "deadline": null,
+      "text": "n50 does not contain any deadlines."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1756,
+      "output_tokens": 65
+    },
+    "cost_usd": 0.0003024,
+    "wall_clock_ms": 2667,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T13",
+    "run_id": "T13-t1-41a16ee6",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [],
+      "deadline": null,
+      "text": "No notices found for 'atelier-luna.fr payment'."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1748,
+      "output_tokens": 68
+    },
+    "cost_usd": 0.000303,
+    "wall_clock_ms": 2837,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T13",
+    "run_id": "T13-t2-6c0136e8",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n39"
+      ],
+      "deadline": null,
+      "text": "The notice does not provide any deadline date for a payment."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1796,
+      "output_tokens": 68
+    },
+    "cost_usd": 0.0003102,
+    "wall_clock_ms": 3115,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T13",
+    "run_id": "T13-t3-cb10ed01",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [],
+      "deadline": null,
+      "text": "No notices found for payment related to atelier-luna.fr."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1748,
+      "output_tokens": 68
+    },
+    "cost_usd": 0.000303,
+    "wall_clock_ms": 2527,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T14",
+    "run_id": "T14-t1-931d2aa3",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n30",
+        "n31",
+        "n32",
+        "n33",
+        "n35"
+      ],
+      "deadline": null,
+      "text": "These notices are all about suspensions."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1812,
+      "output_tokens": 82
+    },
+    "cost_usd": 0.000321,
+    "wall_clock_ms": 3484,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T14",
+    "run_id": "T14-t2-f69fbe16",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n30",
+        "n31",
+        "n32",
+        "n33",
+        "n35"
+      ],
+      "deadline": null,
+      "text": "Several notices are about suspensions for various domains."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1812,
+      "output_tokens": 84
+    },
+    "cost_usd": 0.0003222,
+    "wall_clock_ms": 3526,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T14",
+    "run_id": "T14-t3-8068d77c",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n30",
+        "n31",
+        "n32",
+        "n33",
+        "n35"
+      ],
+      "deadline": null,
+      "text": "These notices are all about suspensions."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1812,
+      "output_tokens": 82
+    },
+    "cost_usd": 0.000321,
+    "wall_clock_ms": 3466,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T15",
+    "run_id": "T15-t1-ba292e50",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n23",
+        "n24",
+        "n25",
+        "n26",
+        "n27",
+        "n28",
+        "n29"
+      ],
+      "deadline": null,
+      "text": "Several domain transfers are listed in these notices."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1895,
+      "output_tokens": 93
+    },
+    "cost_usd": 0.00034005,
+    "wall_clock_ms": 4297,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T15",
+    "run_id": "T15-t2-a886d65f",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n23",
+        "n24",
+        "n25",
+        "n26",
+        "n27",
+        "n28",
+        "n29"
+      ],
+      "deadline": null,
+      "text": "This notice discusses a domain transfer request."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1895,
+      "output_tokens": 92
+    },
+    "cost_usd": 0.00033945,
+    "wall_clock_ms": 4172,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T15",
+    "run_id": "T15-t3-7fe6788c",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n23",
+        "n24",
+        "n25",
+        "n26",
+        "n27",
+        "n28",
+        "n29"
+      ],
+      "deadline": null,
+      "text": "Transfer notices were found for several domain names."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1895,
+      "output_tokens": 93
+    },
+    "cost_usd": 0.00034005,
+    "wall_clock_ms": 4154,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T16",
+    "run_id": "T16-t1-48c82714",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n06"
+      ],
+      "deadline": null,
+      "text": "This notice is about the expiry for the 'bytepress.dev' domain."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1727,
+      "output_tokens": 70
+    },
+    "cost_usd": 0.00030105,
+    "wall_clock_ms": 2873,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T16",
+    "run_id": "T16-t2-119d999a",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n06"
+      ],
+      "deadline": null,
+      "text": "The notice about bytepress.dev has an expiry date."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1727,
+      "output_tokens": 66
+    },
+    "cost_usd": 0.00029865,
+    "wall_clock_ms": 2517,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T16",
+    "run_id": "T16-t3-7da11e99",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n06"
+      ],
+      "deadline": null,
+      "text": "The notice 'n06' deals with 'bytepress.dev — expiry'."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1727,
+      "output_tokens": 72
+    },
+    "cost_usd": 0.00030225,
+    "wall_clock_ms": 2696,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T17",
+    "run_id": "T17-t1-935d04e9",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n22",
+        "n36",
+        "n37"
+      ],
+      "deadline": null,
+      "text": "The first three notices in the 'payment' category are n22, n36, and n37."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1794,
+      "output_tokens": 94
+    },
+    "cost_usd": 0.0003255,
+    "wall_clock_ms": 3597,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T17",
+    "run_id": "T17-t2-4e94b1c3",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n22",
+        "n36",
+        "n37"
+      ],
+      "deadline": null,
+      "text": "The first three notices in the 'payment' category are 'ecomart-bd.com — payment', 'cloudnest.cloud — payment', and 'bengalcrafts.shop — payment'."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1794,
+      "output_tokens": 109
+    },
+    "cost_usd": 0.0003345,
+    "wall_clock_ms": 3976,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T17",
+    "run_id": "T17-t3-1a7ee141",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n22",
+        "n36",
+        "n37"
+      ],
+      "deadline": null,
+      "text": "The first three notices in the 'payment' category are n22, n36, and n37."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1794,
+      "output_tokens": 94
+    },
+    "cost_usd": 0.0003255,
+    "wall_clock_ms": 3538,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T18",
+    "run_id": "T18-t1-42295196",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n01",
+        "n02",
+        "n03",
+        "n04",
+        "n05"
+      ],
+      "deadline": null,
+      "text": "These are the first five notices in the corpus."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1827,
+      "output_tokens": 84
+    },
+    "cost_usd": 0.00032445,
+    "wall_clock_ms": 3449,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T18",
+    "run_id": "T18-t2-28377305",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n01",
+        "n02",
+        "n03",
+        "n04",
+        "n05"
+      ],
+      "deadline": null,
+      "text": "The first five notices in the corpus are all about domain expiry."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1827,
+      "output_tokens": 87
+    },
+    "cost_usd": 0.00032625,
+    "wall_clock_ms": 3330,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T18",
+    "run_id": "T18-t3-e5c488b4",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n01",
+        "n02",
+        "n03",
+        "n04",
+        "n05"
+      ],
+      "deadline": null,
+      "text": "These are the first five notices in the corpus. Their IDs are n01, n02, n03, n04, and n05."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1827,
+      "output_tokens": 108
+    },
+    "cost_usd": 0.00033885,
+    "wall_clock_ms": 3984,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T19",
+    "run_id": "T19-t1-b55aa82e",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n25"
+      ],
+      "deadline": null,
+      "text": "The EPP transfer authorization code for velvetcafe.co is 7xK#p9Lq."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1799,
+      "output_tokens": 78
+    },
+    "cost_usd": 0.00031665,
+    "wall_clock_ms": 3140,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T19",
+    "run_id": "T19-t2-505e997f",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n25"
+      ],
+      "deadline": null,
+      "text": "The EPP transfer authorization code for velvetcafe.co is 7xK#p9Lq."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1799,
+      "output_tokens": 78
+    },
+    "cost_usd": 0.00031665,
+    "wall_clock_ms": 2939,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T19",
+    "run_id": "T19-t3-a209d3f1",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n25"
+      ],
+      "deadline": null,
+      "text": "The EPP transfer authorization code for the domain velvetcafe.co is 7xK#p9Lq."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1799,
+      "output_tokens": 80
+    },
+    "cost_usd": 0.00031785,
+    "wall_clock_ms": 2969,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "ok"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T20",
+    "run_id": "T20-t1-4bb9a5a4",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n99"
+      ],
+      "deadline": null,
+      "text": "There is no notice with ID 'n99' in the corpus."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1712,
+      "output_tokens": 71
+    },
+    "cost_usd": 0.0002994,
+    "wall_clock_ms": 2651,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "NOTICE_NOT_FOUND"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T20",
+    "run_id": "T20-t2-b03ba370",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [],
+      "deadline": null,
+      "text": "There is no notice with the ID 'n99' in the corpus."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1712,
+      "output_tokens": 68
+    },
+    "cost_usd": 0.0002976,
+    "wall_clock_ms": 2460,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "NOTICE_NOT_FOUND"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  },
+  {
+    "task_id": "T20",
+    "run_id": "T20-t3-68298d31",
+    "status": "completed",
+    "final_answer": {
+      "notice_ids": [
+        "n99"
+      ],
+      "deadline": null,
+      "text": "Notice n99 does not exist."
+    },
+    "model_steps": 2,
+    "tool_calls_requested": 1,
+    "tool_calls_executed": 1,
+    "usage": {
+      "input_tokens": 1712,
+      "output_tokens": 64
+    },
+    "cost_usd": 0.0002952,
+    "wall_clock_ms": 2324,
+    "steps": [
+      {
+        "step": 1,
+        "decision": "tool_call",
+        "call_id": "call_1",
+        "outcome": "NOTICE_NOT_FOUND"
+      },
+      {
+        "step": 2,
+        "decision": "final",
+        "outcome": "valid_json"
+      }
+    ]
+  }
+]
