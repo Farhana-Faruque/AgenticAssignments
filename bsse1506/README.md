@@ -7,8 +7,8 @@ allowlisted registry, `tool_call`/`tool_result` messages with call IDs, a schema
 final answer, and one JSONL run record per attempt.
 
 **Results of the submitted run** (`qwen2.5:3b`, 20 tasks × 3 fresh trials):
-pass@3 = **90%**, pass^3 = **55%**, per-trial pass rate = **68.3%**, median 2.8 s and p95 5.9 s
-per attempt, notional cost $0.027 under the Class 1 ledger. See
+pass@3 = **85%**, pass^3 = **40%**, per-trial pass rate = **63.3%**, median 31.9 s and p95 59.0 s
+per attempt, notional cost $0.026 under the Class 1 ledger. See
 [artifacts/results_summary.md](artifacts/results_summary.md).
 
 ## Setup
@@ -160,7 +160,7 @@ lecture's `schema_notice.py`:
 `tool_result` it produced (`{"type": "tool_result", "tool_call_id": "call_1", "ok": true,
 "data": {...}}`, or `"ok": false` with `error: {code, message, retryable}`). Both are
 stored in the call's `steps` entry and written, one line per call, to
-`artifacts/tool_calls.jsonl` (the submitted run has 106). Add `--verbose` to print each
+`artifacts/tool_calls.jsonl` (the submitted run has 97). Add `--verbose` to print each
 pair as the evaluation runs.
 
 **Short form.** `artifacts/run_summaries.json` is a pretty-printed JSON array with all 60
