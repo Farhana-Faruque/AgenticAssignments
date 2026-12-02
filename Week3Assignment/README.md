@@ -14,7 +14,7 @@ per attempt, notional cost $0.026 under the Class 1 ledger. See
 ## Setup
 
 ```bash
-cd bsse1506
+cd Week3Assignment
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt     # jsonschema, the validator used in Lecture 03
@@ -43,7 +43,7 @@ python eval/run_eval.py
 ## Project layout
 
 ```
-bsse1506/
+Week3Assignment/
   data/notices.json        the 50-notice Class 2 corpus (id, title, category, text)
   corpus.py                loads the corpus into a read-only index
   schemas.py               every JSON Schema: tool inputs and outputs, tool call, tool result,
