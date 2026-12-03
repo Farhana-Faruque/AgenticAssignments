@@ -1,0 +1,151 @@
+﻿id,language,category,prompt,output,input_tokens,output_tokens,total_tokens,cost_usd,latency_s,load_s,done_reason
+1,english,question,What is the capital of Japan?,The capital of Japan is Tokyo.,35,8,43,1.005e-05,1.351,0.011,stop
+1,bangla,question,জাপানের রাজধানী কী?,জাপানের রাজধানী হল দোহা (Tokyo).,49,30,79,2.5350000000000003e-05,3.716,0.101,stop
+2,bangla,question,বাংলাদেশের জাতীয় সংগীত কে লিখেছেন?,বাংলাদেশের জাতীয় সংগীত লিখেছেন নাইজার কুমার।,67,51,118,4.065e-05,5.848,0.006,stop
+2,english,question,Who wrote the national anthem of Bangladesh?,"The national anthem of Bangladesh, ""Amar Shonar,"" was written by Rabindranath Tagore.",36,24,60,1.9799999999999997e-05,2.812,0.008,stop
+3,english,question,How many days are there in a leap year?,There are 366 days in a leap year.,38,13,51,1.35e-05,1.527,0.008,stop
+3,bangla,question,একটি অধিবর্ষে কত দিন থাকে?,একটি অধিবর্ষে কাটানো হয় 150 থেকে 166 দিন। এটি বিভিন্ন প্রতিষ্ঠান এবং প্রতিষ্ঠানের মধ্যে একটি বিচিবিন্যাস হিসেবে ব্যবহৃত হয,54,128,182,8.489999999999999e-05,17.076,0.013,length
+4,bangla,question,কোন গ্রহকে লাল গ্রহ বলা হয়?,লাল গ্রহ হল ভূমি (Earth)।,58,22,80,2.1899999999999997e-05,3.393,0.014,stop
+4,english,question,Which planet is known as the Red Planet?,Mars,37,3,40,7.35e-06,0.511,0.075,stop
+5,english,question,What is the longest river in the world?,The longest river in the world is the Nile River.,37,12,49,1.275e-05,1.613,0.007,stop
+5,bangla,question,বিশ্বের দীর্ঘতম নদী কোনটি?,বিশ্বের দীর্ঘতম নদী হল গাজিসা।,57,33,90,2.835e-05,4.258,0.011,stop
+6,bangla,question,আকাশ নীল কেন?,আকাশ নীল হওয়া সাধারণভাবে বিশ্বাস করা হয় যে সূর্য এবং মাসের উজ্জ্বলতা আকাশের সামান্য রঙের স্টেটাস কোমল করে নীল হয়ে যায,42,128,170,8.31e-05,16.91,0.01,length
+6,english,question,Why is the sky blue?,"The sky appears blue because of the dominant scattering of sunlight by molecules of air. Sunlight is composed of many colors, and blue light is scattered more easily by air molecules due to its shorter wavelength.",34,41,75,2.9699999999999997e-05,5.401,0.01,stop
+7,english,question,What is the boiling point of water in Celsius?,The boiling point of water in Celsius is 100 degrees.,38,15,53,1.47e-05,2.202,0.038,stop
+7,bangla,question,পানির স্ফুটনাঙ্ক সেলসিয়াসে কত?,পানির স্ফুটনাঙ্ক (Freezing point) সেলসিয়াসে -18.4°C বা -37.1°F হয়।,61,56,117,4.275e-05,7.858,0.014,stop
+8,bangla,question,মাধ্যাকর্ষণ কে আবিষ্কার করেছিলেন?,মাধ্যাকর্ষণ নাইমেস আবিষ্কার করেছিলেন।,61,38,99,3.1950000000000004e-05,4.948,0.012,stop
+8,english,question,Who discovered gravity?,"Gravity was not discovered by a single person, but rather it is a fundamental force of nature described by physics.",32,23,55,1.8599999999999998e-05,2.938,0.07,stop
+9,english,question,What is the largest mammal on Earth?,The largest mammal on Earth is the Blue Whale.,37,12,49,1.275e-05,1.589,0.013,stop
+9,bangla,question,পৃথিবীর বৃহত্তম স্তন্যপায়ী প্রাণী কোনটি?,পৃথিবীর বৃহত্তম স্তন্যপায়ী প্রাণী হল মাছ। এটি বিশ শতাব্দী পর্যন্ত বিশ শতাব্দী পর্যন্ত পৃথিবীর সবচেয়ে বৃহৎ স্তন্যপ,76,128,204,8.82e-05,15.903,0.008,length
+10,bangla,instruction,নতুন প্রতিবেশীর জন্য একটি ছোট শুভেচ্ছাবার্তা লিখুন।,"ভালো করে থাকুন এবং আমাদের সাথে যান, নতুন প্রতিবেশী। আমরা আপনার জন্য আকর্ষণীয় এবং সুখী সময় দেওয়ার জন্য আশা করি।",84,126,210,8.819999999999999e-05,20.283,0.014,stop
+10,english,instruction,Write a short greeting for a new neighbour.,Hello there! Welcome to your new neighborhood! Hope you enjoy your stay.,37,16,53,1.5149999999999999e-05,4.189,0.014,stop
+11,english,instruction,List three healthy breakfast ideas.,"1. Oatmeal with fresh fruits and a sprinkle of nuts.
+2. Greek yogurt with honey and mixed berries.
+3. Smoothie bowl with spinach, banana, and almond milk.",34,39,73,2.85e-05,7.08,0.465,stop
+11,bangla,instruction,স্বাস্থ্যকর সকালের নাস্তার তিনটি ধারণা লিখুন।,"1. নাস্তার পরিমাণ স্বাস্থ্যের জন্য নির্ধারণ করা উচিত।
+2. নাস্তার পরিমাণ এবং সময় স্বাস্থ্য কর্মীর নির্দেশে করা উচিত।
+3. নাস্ত",74,128,202,8.79e-05,18.214,0.018,length
+12,bangla,instruction,"""শুভ সকাল"" কথাটি ফরাসি ভাষায় অনুবাদ করুন।","""Bonne matinée""",74,7,81,1.53e-05,2.25,0.023,stop
+12,english,instruction,"Translate ""good morning"" into French.","good morning in French is ""bonne matinée""",36,13,49,1.3199999999999999e-05,1.912,0.014,stop
+13,english,instruction,Give me three tips to sleep better.,"1. Establish a regular sleep schedule and try to go to bed and wake up at the same time every day.
+2. Create a relaxing bedtime routine to help signal your body that it's time to sleep.
+3. Make sure your sleeping environment is conducive to sleep, which means it should be quiet, dark, and cool.",36,67,103,4.56e-05,13.443,0.013,stop
+13,bangla,instruction,ভালো ঘুমের জন্য আমাকে তিনটি পরামর্শ দিন।,"1. ঘুমোনার সময় সকালে এবং সন্ধ্যায় করুন।
+2. ঘুমোনার পর আপনার মনে একটি পানি নিন যা আপনার শোকার সম্পর্কে বিশ্বাসী হবে।
+",70,128,198,8.73e-05,19.065,0.025,length
+14,bangla,instruction,বৃষ্টি নিয়ে দুই লাইনের একটি কবিতা লিখুন।,"বৃষ্টির পানের ধারা,
+লোহার বাড়িয়ে জলের শব্দ।",73,49,122,4.034999999999999e-05,7.561,0.024,stop
+14,english,instruction,Write a two-line poem about rain.,"Raindrops kiss the ground,
+A melody of soft sound.",36,13,49,1.3199999999999999e-05,1.712,0.045,stop
+15,english,instruction,Suggest a name for a pet cat.,Whiskers,37,4,41,7.95e-06,0.791,0.014,stop
+15,bangla,instruction,পোষা বিড়ালের জন্য একটি নাম প্রস্তাব করুন।,বিলাসপুরা,73,11,84,1.7549999999999996e-05,2.435,0.007,stop
+16,bangla,instruction,সভার অনুরোধ জানিয়ে একটি ভদ্র ইমেইল বিষয়ের লাইন লিখুন।,আপনি সভার অনুরোধ জানানোর জন্য একটি ভদ্র ইমেল লিখতে চান?,88,59,147,4.8599999999999995e-05,8.446,0.013,stop
+16,english,instruction,Write a polite email subject line asking for a meeting.,Request Meeting - [Project Name],39,8,47,1.0649999999999998e-05,1.157,0.015,stop
+17,english,instruction,Name five fruits that are rich in vitamin C.,"Orange, Lime, Grapefruit, Kiwi, Strawberry",38,12,50,1.2899999999999998e-05,1.557,0.014,stop
+17,bangla,instruction,ভিটামিন সি সমৃদ্ধ পাঁচটি ফলের নাম বলুন।,"ভিটামিন সি সমৃদ্ধ ফলগুলো: কুকুরি, কুচুকি, কুচুলা, কুচুলা ও কুচুলা (এই নামগুলো সম্পর্কে বিভিন্ন প্রকারের মিথ্যা বলা",69,128,197,8.714999999999999e-05,16.541,0.008,length
+18,bangla,explanation,সালোকসংশ্লেষণ কী তা ব্যাখ্যা করুন।,সালোকসংশ্লেষণ হলো একটি পদার্থের বিভিন্ন সালোক মূলক থেকে বিশিষ্ট বিভিন্ন সালোক পদার্থের সমষ্টিকে বৈশিষ্ট্য বিশ্লেষণ করা। এ,66,128,194,8.67e-05,16.58,0.015,length
+18,english,explanation,Explain what photosynthesis is.,"Photosynthesis is the process by which plants, algae, and some bacteria use sunlight, carbon dioxide, and water to produce oxygen and energy in the form of sugar. This process occurs in the chloroplasts of plant cells, where chlorophyll captures sunlight. The energy from sunlight is used to convert carbon dioxide and water into glucose (a type of sugar) and oxygen, which is then released into the atmosphere.",35,84,119,5.565e-05,10.343,0.006,stop
+19,english,explanation,Explain how a rainbow forms.,"A rainbow forms when sunlight passes through water droplets in the air, causing the light to separate into different colors due to a phenomenon called dispersion. This dispersion causes the light to bend at different angles, creating a spectrum of colors. The primary rainbow is composed of red on the outside and violet on the inside.",35,63,98,4.3049999999999996e-05,8.113,0.017,stop
+19,bangla,explanation,রামধনু কীভাবে তৈরি হয় তা ব্যাখ্যা করুন।,রামধনু তৈরির জন্য ব্যবহৃত পদার্থগুলি এবং তার পদার্থগুলির মিশ্রণের পদ্ধতি ব্যাখ্যা করা যায়। তবে এটি বিতর্গনীয় বিষয় হ,73,128,201,8.775e-05,18.5,0.008,length
+20,bangla,explanation,মুদ্রাস্ফীতি কী এবং এটি কেন গুরুত্বপূর্ণ?,মুদ্রাস্ফীতি হল একটি প্রজ্ঞানী প্রতিক্রিয়া যা মুদ্রার প্রচলনের ফলে বাণিজ্যিক সংক্রান্তি ও বাণিজ্যিক প্রতিরোধের মধ্যে সম,76,128,204,8.82e-05,17.824,0.005,length
+20,english,explanation,What is inflation and why does it matter?,"Inflation is the rate at which the general level of prices for goods and services is rising, and, consequently, the purchasing power of currency is falling. It matters because it affects the value of money, the cost of living, and can influence economic policies and investments.",37,55,92,3.8549999999999995e-05,7.462,0.012,stop
+21,english,explanation,Explain what the internet is to a child.,"The internet is like a big library where you can find lots of information and stories from all around the world. You can also use it to talk to your friends, play games, and watch videos. It's like having a friend in every corner of the world!",38,54,92,3.8100000000000005e-05,6.769,0.005,stop
+21,bangla,explanation,একটি শিশুকে ইন্টারনেট কী তা বুঝিয়ে বলুন।,শিশুকে ইন্টারনেট হল একটি বইয়ের মতো বানানি প্রতিভাত্তি যা আমাদের কোন বিষয়ে জানতে পারে। ইন্টারনেটে আমরা বিভিন্ন বইয়ের বান,75,128,203,8.805e-05,22.924,0.007,length
+22,bangla,explanation,টিকা কীভাবে কাজ করে?,টিকা (TikTok) একটি মোবাইল ফ্যাশন ও কোম্পানি বিন্যাসে বিন্যাসে প্রোগ্রাম করা একটি অনলাইন মিউজিক এবং কোম্পানি হ্যান্ডল করে অনলাইন,49,128,177,8.414999999999999e-05,19.579,0.012,length
+22,english,explanation,How do vaccines work?,"Vaccines work by introducing a small, safe piece of a pathogen (like a virus or bacteria) or a simulation of its components into the body. This causes the immune system to recognize and create an immune response without getting the full-blown disease. The immune system then remembers this pathogen, so if the person is exposed to the real pathogen later, their immune system can quickly fight it off.",33,84,117,5.5350000000000004e-05,20.512,0.006,stop
+23,english,explanation,Explain the difference between weather and climate.,"Weather refers to the short-term state of the atmosphere at a particular place, including temperature, humidity, wind, and precipitation. Climate, on the other hand, is the long-term average of these conditions over many years.",37,45,82,3.255e-05,12.175,0.015,stop
+23,bangla,explanation,আবহাওয়া ও জলবায়ুর পার্থক্য ব্যাখ্যা করুন।,"আবহাওয়া ও জলবায়ুর পার্থক্য ব্যাখ্যা করার জন্য, আমরা এই দুটি বিষয়কে সাহায্য করে যাতে তাদের মধ্যে পার্থক্যটি বুঝতে সাহায",75,128,203,8.805e-05,30.854,0.011,length
+24,bangla,explanation,পৃথিবীতে ঋতু পরিবর্তনের কারণ কী?,পৃথিবীতে ঋতু পরিবর্তনের কারণ হল পৃথিবীর ক্ষেত্রে জল ও পৃথিবীর কেন্দ্রের মধ্যে বিদ্রূপ বা বিভাজন হিসেবে বিভিন্ন প্রকৃতি,64,128,192,8.639999999999999e-05,28.036,0.011,length
+24,english,explanation,What causes the seasons on Earth?,"The seasons on Earth are caused by the axial tilt of the Earth (approximately 23. 5 degrees) and its revolution around the Sun. As Earth orbits the Sun, this tilt means different parts of the planet receive varying amounts of sunlight, leading to seasonal changes.",35,56,91,3.885e-05,15.167,0.013,stop
+25,english,explanation,Explain what a database is.,"A database is an organized collection of data that is stored and accessed electronically. It allows for efficient storage, retrieval, and management of data. Databases are designed to store large amounts of information and can be accessed by multiple users simultaneously. They are used in various applications, including business, healthcare, and education.",35,63,98,4.3049999999999996e-05,14.245,0.015,stop
+25,bangla,explanation,ডেটাবেস কী তা ব্যাখ্যা করুন।,ডেটা বোকার (ডেটাবেস) হল ডেটা সংযোগ এবং ডেটা সংযোগের মধ্যে একটি স্থানীয় সংক্রান্তি। এটি হল একটি সংক্রান্তি যেখানে ডেটা,58,128,186,8.55e-05,29.374,0.012,length
+26,bangla,arithmetic,১৭ এর সাথে ২৫ যোগ করলে কত হয়?,32,64,3,67,1.14e-05,3.45,0.012,stop
+26,english,arithmetic,What is 17 plus 25?,The sum of 17 plus 25 is 42.,38,16,54,1.53e-05,4.467,0.016,stop
+27,english,arithmetic,What is 144 divided by 12?,12,40,3,43,7.8e-06,1.044,0.017,stop
+27,bangla,arithmetic,১৪৪ কে ১২ দিয়ে ভাগ করলে কত হয়?,১২ দিয়ে ১৪৪ ভাগ হয় ১২০।,67,36,103,3.165e-05,9.337,0.01,stop
+28,bangla,arithmetic,৯ কে ৮ দিয়ে গুণ করলে কত হয়?,৯ কে ৮ দিয়ে গুণ করলে ৭২ হয়.,62,37,99,3.15e-05,10.239,0.057,stop
+28,english,arithmetic,What is 9 multiplied by 8?,72,37,3,40,7.35e-06,1.13,0.061,stop
+29,english,arithmetic,What is 15 percent of 200?,30,40,3,43,7.8e-06,0.933,0.016,stop
+29,bangla,arithmetic,২০০ এর ১৫ শতাংশ কত?,15% of 200 is 30.,52,14,66,1.62e-05,1.955,0.004,stop
+30,bangla,arithmetic,১০০ থেকে ৪৮ বিয়োগ করুন।,৬২,60,5,65,1.2e-05,2.659,0.011,stop
+30,english,arithmetic,Subtract 48 from 100.,52,39,3,42,7.65e-06,0.773,0.008,stop
+31,english,arithmetic,What is the square root of 81?,9,38,2,40,6.9e-06,0.519,0.01,stop
+31,bangla,arithmetic,৮১ এর বর্গমূল কত?,৮১ এর বর্গমূল ৯ এখনি।,48,26,74,2.28e-05,4.744,0.008,stop
+32,bangla,arithmetic,একটি শার্টের দাম ৫০০ টাকা এবং এতে ২০ শতাংশ ছাড় আছে। চূড়ান্ত দাম কত?,"শার্টের দাম ও ২০ শতাংশ ছাড় হিসেবে চিন্তা করলে, চূড়ান্ত দাম হবে 600 টাকা।
+
+(explicit calculation: শার্টের দাম 500 টাকা এবং ২০ শতাংশ ছাড়",106,128,234,9.269999999999999e-05,34.424,0.005,length
+32,english,arithmetic,A shirt costs 500 taka and has a 20 percent discount. What is the final price?,The final price after a 20% discount on a 500 taka shirt is 400 taka.,52,28,80,2.46e-05,6.944,0.012,stop
+33,english,arithmetic,"If a train travels 60 km in one hour, how far will it go in 3 hours?",The train will travel 180 km in 3 hours.,50,15,65,1.65e-05,4.355,0.013,stop
+33,bangla,arithmetic,একটি ট্রেন এক ঘণ্টায় ৬০ কিলোমিটার গেলে ৩ ঘণ্টায় কত দূর যাবে?,"একটি ট্রেন ৬০ কিলোমিটার যায় এক ঘণ্টায়, তাই ৩ ঘণ্টায় যাবে ৬০ * ৩ = ১৮০ কিলোমিটার.",97,96,193,7.214999999999999e-05,29.4,0.011,stop
+34,bangla,summary,এক বাক্যে সারসংক্ষেপ করুন: সুন্দরবন বিশ্বের বৃহত্তম ম্যানগ্রোভ বন। এটি রয়েল বেঙ্গল টাইগারসহ আরও অনেক প্রজাতির আবাসস্থল। বনটি উপকূলকে ঝড় থেকে রক্ষা করে।,সুন্দরবন বিশ্বের বৃহত্তম ম্যানগ্রোভ বন এবং রয়েল বেঙ্গল টাইগারসহ অনেক প্রজাতির আবাসস্থল। বনটি উপকূলকে ঝড় থেকে রক্ষা করে।,189,128,317,0.00010515,33.949,0.015,length
+34,english,summary,Summarise in one sentence: The Sundarbans is the largest mangrove forest in the world. It is home to the Royal Bengal Tiger and many other species. The forest protects the coast from storms.,"The Sundarbans, a vast mangrove forest and home to tigers, safeguards coastal areas from storms.",70,23,93,2.4299999999999998e-05,9.065,0.016,stop
+35,english,summary,Summarise in one sentence: Coffee is one of the most popular drinks in the world. It is made from roasted beans and contains caffeine. Many people drink it in the morning to feel awake.,"Coffee, made from roasted beans and containing caffeine, is widely popular as a morning drink to stay awake.",68,22,90,2.34e-05,8.42,0.007,stop
+35,bangla,summary,এক বাক্যে সারসংক্ষেপ করুন: কফি বিশ্বের সবচেয়ে জনপ্রিয় পানীয়গুলোর একটি। এটি ভাজা বীজ থেকে তৈরি হয় এবং এতে ক্যাফেইন থাকে। অনেকে সকালে সজাগ থাকতে এটি পান করেন।,কফি বিশ্বের সবচেয়ে জনপ্রিয় পানীয় একটি এবং এটি ভাজা বীজ থেকে তৈরি হয় যার মধ্যে ক্যাফেইন রয়েছে। অনেকে সকালে সজাগ থাক,200,128,328,0.0001068,33.62,0.019,length
+36,bangla,summary,এক বাক্যে সারসংক্ষেপ করুন: বাইসাইকেল ভ্রমণের একটি সস্তা ও পরিচ্ছন্ন উপায়। এতে জ্বালানি লাগে না এবং আরোহী সুস্থ থাকেন। অনেক শহর এর জন্য আলাদা লেন তৈরি করছে।,বাইসাইকেল ভ্রমণ একটি সস্তা এবং পরিচ্ছন্ন উপায় যা জ্বালানি থামার এবং আরোহীরা সুস্থ থাকার জন্য উপযোগী। অনেক শহর এটি জন্য,192,128,320,0.00010559999999999999,41.233,0.012,length
+36,english,summary,Summarise in one sentence: Bicycles are a cheap and clean way to travel. They need no fuel and keep the rider fit. Many cities are building special lanes for them.,"Bicycles are affordable, eco-friendly transportation that require no fuel and promote fitness, with many cities now creating dedicated lanes for them.",66,28,94,2.6700000000000002e-05,5.005,0.051,stop
+37,english,summary,Summarise in one sentence: Libraries lend books for free. They also offer quiet places to study and computers to use. Many hold events for children.,"Libraries provide free book lending while offering study spaces, computers, and events for children.",59,19,78,2.025e-05,5.451,0.008,stop
+37,bangla,summary,এক বাক্যে সারসংক্ষেপ করুন: লাইব্রেরি বিনামূল্যে বই ধার দেয়। সেখানে পড়াশোনার জন্য শান্ত জায়গা এবং ব্যবহারের জন্য কম্পিউটারও থাকে। অনেক লাইব্রেরি শিশুদের জন্য অনুষ্ঠান আয়োজন করে।,লাইব্রেরি বিনামূল্যে বই ধার দেয় এবং পড়াশোনার জন্য শান্ত জায়গা এবং কম্পিউটার থাকে। অনেক লাইব্রেরি শিশুদের জন্য অনুষ্ঠ,220,128,348,0.0001098,34.791,0.012,length
+38,bangla,summary,এক বাক্যে সারসংক্ষেপ করুন: মৌমাছি কলোনি নামে বড় দলে বাস করে। তারা ফুল থেকে মধু সংগ্রহ করে মধু তৈরি করে। এতে তারা পরাগ ছড়িয়ে গাছ বাড়তেও সাহায্য করে।,মৌমাছি কলোনি ফুল থেকে মধু সংগ্রহ করে তৈরি করে এবং গাছ বাড়ানোর জন্য পরাগ ছড়ায়।,192,92,284,8.4e-05,31.298,0.012,stop
+38,english,summary,Summarise in one sentence: Honeybees live in large groups called colonies. They collect nectar from flowers to make honey. In doing so they also help plants grow by spreading pollen.,"Honeybees live in colonies, collect nectar to make honey, and help plants grow by pollination.",67,24,91,2.4449999999999995e-05,8.881,0.016,stop
+39,english,summary,Summarise in one sentence: The Moon orbits the Earth about once every 27 days. It has no air or water on its surface. Its gravity causes the tides in our oceans.,"The Moon orbits Earth approximately every 27 days, lacks air and water on its surface, and influences ocean tides.",68,26,94,2.5799999999999997e-05,11.312,0.013,stop
+39,bangla,summary,এক বাক্যে সারসংক্ষেপ করুন: চাঁদ প্রায় ২৭ দিনে একবার পৃথিবীকে প্রদক্ষিণ করে। এর পৃষ্ঠে বাতাস বা পানি নেই। এর মাধ্যাকর্ষণের কারণে আমাদের সাগরে জোয়ার-ভাটা হয়।,চাঁদ প্রায় 27 দিনে পৃথিবীকে প্রদক্ষিণ করে এবং এর মাধ্যাকর্ষণের কারণে আমাদের সাগরে জোয়ার-ভাটা হয়। চাঁদে বাতাস বা পানি ন,197,128,325,0.00010635,24.775,0.017,length
+40,bangla,summary,"এক বাক্যে সারসংক্ষেপ করুন: পুনর্ব্যবহার কাগজ, কাচ ও প্লাস্টিকের মতো ব্যবহৃত জিনিসকে নতুন পণ্যে পরিণত করে। এতে বর্জ্য কমে ও শক্তি সাশ্রয় হয়। এটি প্রাকৃতিক সম্পদ রক্ষায়ও সাহায্য করে।","নতুন পণ্য হিসেবে পুনর্ব্যবহার কাগজ, কাচ ও প্লাস্টিকের বিনিময় কমে ও শক্তি বৃদ্ধি হয়। এটি প্রাকৃতিক সম্পদ রক্ষার জন্য সাহ",221,128,349,0.00010994999999999999,18.381,0.016,length
+40,english,summary,"Summarise in one sentence: Recycling turns used materials such as paper, glass and plastic into new products. It reduces waste and saves energy. It also helps protect natural resources.","Recycling converts used materials into new products, reducing waste and conserving energy while protecting natural resources.",64,21,85,2.22e-05,3.615,0.011,stop
+41,english,long_prompt,"I am planning a three-day trip to Cox's Bazar with my family. Please suggest a simple plan for each day, including what to eat and which places to visit, and keep the budget low.","Day 1:
+- Morning: Visit Cox's Bazar Beach Park for a leisurely walk and some swimming.
+- Lunch: Try the local seafood at a nearby restaurant.
+- Evening: Explore the local market for souvenirs and snacks.
+
+Day 2:
+- Morning: Visit the Cox's Bazar Zoo for a family-friendly day.
+- Lunch: Have lunch at a local restaurant.
+- Evening: Go for a boat ride on the Bay of Bengal.
+
+Day 3:
+- Morning: Visit the Cox's Bazar Tea Garden for a tea plantation tour.
+- Lunch: Have lunch at a local tea garden restaurant.
+- Evening",69,128,197,8.714999999999999e-05,15.583,0.009,length
+41,bangla,long_prompt,"আমি পরিবারের সাথে কক্সবাজারে তিন দিনের ভ্রমণের পরিকল্পনা করছি। অনুগ্রহ করে প্রতিদিনের জন্য একটি সহজ পরিকল্পনা দিন, কী খাব এবং কোন কোন জায়গায় যাব তা সহ, এবং বাজেট কম রাখুন।","প্রথম দিন: সিটিস্ক্যাউট করে যাও। পরে সকালে স্টেশনে পৌঁছাও। সন্ধ্যে পরিবারের সাথে যাও।
+
+দ্বিতীয় দিন: পরিবারের সাথে কক্সবাজারে",210,128,338,0.0001083,17.369,0.007,length
+42,bangla,long_prompt,"আমি প্রোগ্রামিং শেখা শুরু করতে চাই কিন্তু কোথা থেকে শুরু করব জানি না। একজন নতুনের প্রথমে কী শেখা উচিত, কোন ভাষা ভালো পছন্দ এবং প্রতিদিন কত ঘণ্টা অনুশীলন করা উচিত তা ব্যাখ্যা করুন।","প্রথমে একটি প্রোগ্রামিং ভাষা শিখতে যাওয়া সহজ হয় না। নতুনের জন্য প্রথমে একটি সহজ ভাষা শিখতে যাওয়া উচিত, যেমন পিটিন (Python)। এট",222,128,350,0.00011009999999999999,23.752,0.012,length
+42,english,long_prompt,"I want to start learning programming but I do not know where to begin. Explain what a beginner should learn first, which language is a good choice, and how many hours to practise every day.","For beginners, it's best to start with a language that is easy to learn and has a large community, such as Python. Python is beginner-friendly and can be used for a variety of applications. 
+
+As for how many hours to practice daily, it's more important to have a consistent schedule than to practice for a long time. Aim for at least 1-2 hours of focused practice per day. Consistency is key in learning programming.",67,91,158,6.465e-05,27.962,0.011,stop
+43,english,long_prompt,"My friend is feeling stressed because of exams. Write a kind and encouraging message that gives practical advice about studying, resting and staying calm.","Hey friend, I know exams can be stressful. Here are some tips to help you: try to get enough sleep, take short breaks during study sessions, and don't forget to eat well and stay hydrated. Also, remember to take deep breaths and practice mindfulness to stay calm. You've got this!",55,63,118,4.6049999999999994e-05,18.302,0.02,stop
+43,bangla,long_prompt,"আমার বন্ধু পরীক্ষার কারণে মানসিক চাপে আছে। পড়াশোনা, বিশ্রাম এবং শান্ত থাকার বিষয়ে বাস্তব পরামর্শ দিয়ে একটি সদয় ও উৎসাহমূলক বার্তা লিখুন।","সদয় ও উৎসাহমূলক বার্তা:
+""আমি তোমাকে বিশ্রাম করতে এবং শান্তি থাকতে সহায়তা করতে পরিবে। পড়াশোনা করতে প্রস্তুত থাকুন, তবে",178,128,306,0.0001035,32.605,0.01,length
+44,bangla,long_prompt,"গ্রাম ও শহরের প্রধান পার্থক্যগুলো বর্ণনা করুন। বাসস্থান, যাতায়াত, চাকরি ও পরিবেশ নিয়ে বলুন এবং প্রত্যেকটির একটি করে সুবিধা দিন।","গ্রামের প্রধান পার্থক্য:
+- বাসস্থান: গ্রামের বাসস্থান সাধারণত কম এবং সামান্য বাস পথ থেকে অপরিবেশনী।
+- যাতায়াত: গ্রামের যাত্র",165,128,293,0.00010155,32.167,0.012,length
+44,english,long_prompt,"Describe the main differences between a village and a city. Talk about housing, transport, jobs and the environment, and give one advantage of each.","Housing: In a village, housing is often more affordable and less crowded. In a city, housing can be more expensive and more crowded, but also offers a wider variety of housing options.
+
+Transport: Villages usually have simpler, more local transport systems like walking or bicycles. Cities have extensive public transport systems like buses, trains, and subways.
+
+Jobs: Villages often have a more traditional economy with fewer job opportunities. Cities offer a wider range of jobs and industries.
+
+Environment: Villages tend to have a more natural and less polluted environment. Cities can have more pollution and less green space.
+
+Advantages: In a village,",57,128,185,8.535e-05,32.09,0.017,length
+45,english,long_prompt,"Write a short story for children about a small boat that is afraid of the sea. The story should have a clear beginning, middle and end, and teach a lesson about courage.","Once upon a time, in a small village by the sea, there lived a little boat named Bubbles. Bubbles was a very small boat, with a hull so small that it could barely fit a few children inside. Bubbles was very afraid of the sea. Every time the waves got bigger, Bubbles would tremble and hide under the dock. The villagers tried to cheer Bubbles up, but nothing worked. They tried to tell Bubbles that it was brave to be small, but Bubbles just shook its head and hid deeper under the dock.
+
+One day, a big storm came. The waves were so high that they",64,128,192,8.639999999999999e-05,33.347,0.013,length
+45,bangla,long_prompt,"সমুদ্রকে ভয় পায় এমন একটি ছোট নৌকা নিয়ে শিশুদের জন্য একটি ছোট গল্প লিখুন। গল্পের একটি স্পষ্ট শুরু, মধ্য ও শেষ থাকবে এবং তা সাহসের শিক্ষা দেবে।",এক শিশু ছিল নৌকার পাশে বসে আছে এবং সে সমুদ্রের ভয় পাচ্ছিল। নৌকাটা একটি ছোট নৌকা ছিল যা শিশু নিয়ে যায়। শিশু নৌকায,184,128,312,0.00010439999999999999,37.213,0.006,length
+46,bangla,long_prompt,"আমি একটি ছোট দোকান চালাই এবং আরও গ্রাহক আকর্ষণ করতে চাই। সামাজিক যোগাযোগমাধ্যম ব্যবহার, ছাড় দেওয়া বা সাজসজ্জা উন্নত করার মতো পাঁচটি বাস্তব ধারণা দিন এবং প্রতিটি সংক্ষেপে ব্যাখ্যা করুন।","1. সামাজিক যোগাযোগ ব্যবহার: আপনি সামাজিক মেলামে, ফেসবুক বা ইনসٹাগ্রাম মেলামেতে আপনার দোকানটি প্রচার করতে পারেন। এটি গ্রাহকদে",225,128,353,0.00011055,44.019,0.01,length
+46,english,long_prompt,"I run a small shop and want to attract more customers. Give me five practical ideas, such as using social media, offering discounts or improving the display, and explain each idea briefly.","1. Use Social Media: Engage with your audience by regularly posting updates, sharing customer testimonials, and running contests. This helps build a community around your brand and keeps your brand top-of-mind.
+
+2. Offer Discounts: Run occasional sales or discounts to incentivize purchases. This can be a percentage off, a fixed amount, or a buy-one-get-one-free offer. It's a simple way to boost sales and attract new customers.
+
+3. Improve Display: Ensure your products are well displayed and organized. This makes it easier for customers to find what they're looking for and can make your shop more appealing. It also helps to",65,128,193,8.655e-05,37.089,0.018,length
+47,english,long_prompt,"Explain how to prepare a simple vegetable curry at home. Include the ingredients, the cooking steps in order, and how long it takes to cook.","To prepare a simple vegetable curry at home, you will need the following ingredients: onions, tomatoes, garlic, ginger, curry leaves, green chili, coconut milk, and your choice of vegetables like bell peppers, carrots, and potatoes. 
+
+First, finely chop the onions, tomatoes, garlic, and ginger. Heat some oil in a pan and add the chopped onions. Sauté until the onions turn translucent. Add the tomatoes, curry leaves, and green chili. Cook for a few minutes until the tomatoes soften. 
+
+Next, add the chopped vegetables and continue to cook for about 5 minutes. Then, add the coconut milk and stir",58,128,186,8.55e-05,34.478,0.006,length
+47,bangla,long_prompt,"বাড়িতে সহজ সবজির তরকারি কীভাবে রান্না করতে হয় তা ব্যাখ্যা করুন। উপকরণ, ধাপে ধাপে রান্নার নিয়ম এবং রান্না করতে কত সময় লাগে তা উল্লেখ করুন।","তরকারিটি সহজ হতে হবে, তাই তরকারি বা সবজি প্রথমে পুড়িয়ে ফেলতে হবে। পরে তরকারি এবং সবজি একসাথে গ্যাসে পুড়ে ফেলতে হবে। পরে",177,128,305,0.00010334999999999999,43.581,0.019,length
+48,bangla,long_prompt,"ছাপা বই পড়া এবং ফোনে পড়ার মধ্যে তুলনা করুন। আরাম, খরচ, চোখের স্বাস্থ্য ও সুবিধা নিয়ে আলোচনা করুন এবং শিক্ষার্থীদের জন্য কোনটি সুপারিশ করবেন তা বলুন।","ছাপা বই পড়া এবং ফোনে পড়ার মধ্যে তুলনা করা যায় আরাম, খরচ, চোখের স্বাস্থ্য ও সুবিধা নিয়ে আলোচনা করা যায়। শিক্ষার্থ",195,128,323,0.00010605,47.013,0.015,length
+48,english,long_prompt,"Compare reading a printed book with reading on a phone. Discuss comfort, cost, eye health and convenience, and tell me which one you would recommend for students.","Reading a printed book is generally more comfortable for the eyes and can be more cost-effective in the long run. Printed books are also more convenient for note-taking and can be a better choice for students who need to take detailed notes. However, reading on a phone is more convenient for students who need to access digital resources and can be more cost-effective for short reads or articles. Ultimately, the choice depends on personal preference and the nature of the reading material. For students, a combination of both might be ideal.",60,103,163,7.08e-05,31.344,0.017,stop
+49,english,long_prompt,Our village has a problem with plastic waste in the river. Suggest a simple community plan to clean it and to stop people from throwing more waste in the future.,"A simple community plan could involve organizing regular clean-up events, educating the community about the impact of plastic waste, and implementing a recycling program. Additionally, installing trash bins and increasing awareness through posters and meetings can help reduce future waste.",61,47,108,3.735e-05,16.825,0.015,stop
+49,bangla,long_prompt,আমাদের গ্রামে নদীতে প্লাস্টিক বর্জ্যের সমস্যা আছে। নদী পরিষ্কার করতে এবং ভবিষ্যতে মানুষকে আরও বর্জ্য ফেলা থেকে বিরত রাখতে একটি সহজ সম্প্রদায়ভিত্তিক পরিকল্পনা প্রস্তাব করুন।,আমাদের গ্রামে নদীতে প্লাস্টিক বর্জ্যের সমস্যার জন্য একটি সহজ সম্প্রদায়ভিত্তিক পরিকল্পনা প্রস্তাবনা করা যায়। সেটি হল নদীর প,207,128,335,0.00010784999999999999,43.357,0.016,length
+50,bangla,long_prompt,তরুণদের জন্য সঞ্চয় কেন গুরুত্বপূর্ণ তা ব্যাখ্যা করুন। প্রতি মাসে অল্প অল্প করে কীভাবে শুরু করা যায় এবং কোন লক্ষ্যের জন্য তারা সঞ্চয় করতে পারে তা বর্ণনা করুন।,তরুণদের জন্য সঞ্চয় গুরুত্বপূর্ণ কারণ এটি তাদের শিক্ষার পরিচালনা এবং পরিবেশের সাহায্যে তাদের শিকারীতা প্রভাবিত করে। প্রত,204,128,332,0.0001074,42.181,0.012,length
+50,english,long_prompt,Explain why saving money is important for young people. Describe how to start with a small amount each month and what goals they could save for.,"Saving money is crucial for young people because it helps build financial security, reduces stress, and allows for future goals like education, travel, or emergencies. To start, even a small amount each month can make a significant difference over time. For instance, saving $50 a month at 5% interest for 10 years can grow to over $6,000. Young people can save for various goals such as college education, a down payment on a house, or a vacation fund.",57,102,159,6.975e-05,30.66,0.018,stop

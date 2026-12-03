@@ -1,0 +1,25 @@
+{
+  "model": "qwen2.5:3b",
+  "ollama_version": "0.40.19",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_predict": 128,
+    "num_ctx": 4096
+  },
+  "system_prompt": "Answer correctly and briefly, in the same language as the user's message.",
+  "template_overhead_tokens": 28,
+  "dataset_sha256": "a95eb50505ef9c73245c15ebb26a8da6a6ade0c7a13e9f358b2de033eccf9fca",
+  "pairs": 50,
+  "status": "complete",
+  "started_utc": "2026-12-03T08:07:37+00:00",
+  "python": "3.10.0",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "price_usd_per_million": {
+    "input": 0.15,
+    "output": 0.6
+  },
+  "calls_completed": 100,
+  "elapsed_s": 1537.0,
+  "finished_utc": "2026-12-03T08:33:14+00:00"
+}
